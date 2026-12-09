@@ -126,13 +126,22 @@ class MultipleReviewersPlugin extends GenericPlugin
             ],
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP);
 
-        $version = $this->getCurrentVersion();
-        $query = $version ? '?v=' . rawurlencode($version->getVersionString()) : '';
         $baseUrl = $request->getBaseUrl() . '/' . $this->getPluginPath();
-        $templateMgr->addStyleSheet('multipleReviewers', $baseUrl . '/styles/multipleReviewers.css' . $query, ['contexts' => ['backend']]);
+        $templateMgr->addStyleSheet('multipleReviewers', $baseUrl . '/styles/multipleReviewers.css' . $this->assetQuery('styles/multipleReviewers.css'), ['contexts' => ['backend']]);
         $templateMgr->addJavaScript('multipleReviewersData', 'window.multipleReviewers = ' . $data . ';', ['inline' => true, 'contexts' => ['backend'], 'priority' => TemplateManager::STYLE_SEQUENCE_LATE]);
-        $templateMgr->addJavaScript('multipleReviewers', $baseUrl . '/js/multipleReviewers.js' . $query, ['contexts' => ['backend'], 'priority' => TemplateManager::STYLE_SEQUENCE_LAST]);
+        $templateMgr->addJavaScript('multipleReviewers', $baseUrl . '/js/multipleReviewers.js' . $this->assetQuery('js/multipleReviewers.js'), ['contexts' => ['backend'], 'priority' => TemplateManager::STYLE_SEQUENCE_LAST]);
 
         return Hook::CONTINUE;
+    }
+
+    /**
+     * The query string of a file of the plugin: its version and the time of the file, so that
+     * browsers load the file again after an update, even within the same version.
+     */
+    protected function assetQuery(string $file): string
+    {
+        $version = $this->getCurrentVersion();
+        $time = @filemtime(__DIR__ . '/' . $file);
+        return '?v=' . rawurlencode(($version ? $version->getVersionString() : '0') . ($time ? '-' . $time : ''));
     }
 }
