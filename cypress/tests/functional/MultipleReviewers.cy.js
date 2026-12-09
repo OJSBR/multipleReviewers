@@ -142,7 +142,7 @@ describe('Multiple Reviewers plugin', function() {
 					const rounds = (submission.reviewRounds || []).filter((round) => round.stageId === 3);
 					if (rounds.length) {
 						const roundId = rounds[rounds.length - 1].id;
-						const assigned = (submission.reviewAssignments || []).filter((assignment) => assignment.reviewRoundId === roundId).length;
+						const assigned = (submission.reviewAssignments || []).filter((assignment) => assignment.roundId === roundId && !assignment.dateCancelled).length;
 						if (!best || assigned < best.assigned) {
 							best = {assigned: assigned, target: {id: submission.id, stageId: 3, reviewRoundId: roundId}};
 						}
@@ -155,7 +155,7 @@ describe('Multiple Reviewers plugin', function() {
 	};
 
 	const reviewAssignments = (submissionId) => api(pageUrl('api/v1/submissions/' + submissionId)).then((submission) => {
-		return (submission.reviewAssignments || []).filter((assignment) => !assignment.cancelled);
+		return (submission.reviewAssignments || []).filter((assignment) => !assignment.dateCancelled);
 	});
 
 	const openWorkflow = (submissionId) => {
