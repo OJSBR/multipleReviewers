@@ -59,6 +59,18 @@ class MultipleReviewersForm extends AdvancedSearchReviewerForm
     }
 
     /**
+     * The core form, with the message of the template "Review request" already in
+     * place: the core form fills it only when a reviewer is selected, and this
+     * form shows the message from the start.
+     */
+    public function initData()
+    {
+        parent::initData();
+        $messages = (array) $this->getData('reviewerMessages');
+        $this->setData('personalMessage', $messages[ReviewRequest::getEmailTemplateKey()] ?? '');
+    }
+
+    /**
      * Reads the list of reviewers besides the fields of the core form.
      */
     public function readInputData()
@@ -88,6 +100,12 @@ class MultipleReviewersForm extends AdvancedSearchReviewerForm
         if (count($ids) > self::MAX_REVIEWERS) {
             $this->addError('reviewerIds', __('plugins.generic.multipleReviewers.error.tooMany', ['max' => self::MAX_REVIEWERS]));
             return false;
+        }
+
+        // The core sends the message as it comes and fails on an empty one.
+        if (!$this->getData('skipEmail') && trim(strip_tags((string) $this->getData('personalMessage'))) === '') {
+            $this->addError('personalMessage', __('email.bodyRequired'));
+            $valid = false;
         }
 
         $context = Application::get()->getRequest()->getContext();

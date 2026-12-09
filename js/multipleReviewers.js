@@ -69,15 +69,26 @@
 				}, 50);
 			}
 
-			/** The message of the core template, set once, as the core form does for its single reviewer. */
+			function text(html) {
+				return String(html || '').replace(/<[^>]*>|&nbsp;|\s/g, '');
+			}
+
+			/**
+			 * The message of the core template for the first reviewer of the list, as the core
+			 * form does for its single reviewer: "Review request, subsequent round" for a reviewer
+			 * of the previous round. A message the editor has written is never replaced.
+			 */
 			function setMessage(reviewerId) {
 				var textarea = form.querySelector('#reviewerFormFooter [name="personalMessage"]');
 				if (!textarea) {
 					return;
 				}
 				var editor = window.tinyMCE && window.tinyMCE.EditorManager ? window.tinyMCE.EditorManager.get(textarea.id) : null;
-				var current = editor ? editor.getContent() : textarea.value;
-				if (current && current.replace(/<[^>]*>|&nbsp;|\s/g, '') !== '') {
+				var current = text(editor && editor.initialized ? editor.getContent() : textarea.value);
+				var untouched = current === '' || Object.keys(messages).some(function (key) {
+					return text(messages[key]) === current;
+				});
+				if (!untouched) {
 					return;
 				}
 				var key = lastRound.indexOf(Number(reviewerId)) !== -1 && messages.REVIEW_REQUEST_SUBSEQUENT ? 'REVIEW_REQUEST_SUBSEQUENT' : 'REVIEW_REQUEST';
@@ -85,10 +96,9 @@
 				if (!content) {
 					return;
 				}
-				if (editor) {
+				textarea.value = content;
+				if (editor && editor.initialized) {
 					editor.setContent(content);
-				} else {
-					textarea.value = content;
 				}
 				var hidden = form.querySelector('#reviewerFormFooter input[name="template"]');
 				if (hidden) {
@@ -117,6 +127,7 @@
 				if (max && ids().length >= max) {
 					return;
 				}
+				var first = ids().length === 0;
 				var name = reviewer.fullName || String(id);
 				var item = document.createElement('li');
 				item.className = 'multipleReviewers__item';
@@ -133,7 +144,9 @@
 				removeButton(item, name);
 				list.appendChild(item);
 				refresh();
-				setMessage(id);
+				if (first) {
+					setMessage(id);
+				}
 				announce(format(i18n.added, {name: name}));
 			}
 
