@@ -58,3 +58,7 @@ msgstr "{$name} bekerült a kiválasztott bírálók közé."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} kikerült a kiválasztott bírálók közül."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "A listán"

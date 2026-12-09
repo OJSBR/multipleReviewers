@@ -45,3 +45,6 @@ msgstr "{$name} aggiunto ai revisori selezionati."
 
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} rimosso dai revisori selezionati."
+
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Nella lista"

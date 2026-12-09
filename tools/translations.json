@@ -12,7 +12,8 @@
   "{$name} cannot be added: already assigned to this review round or not a reviewer of this journal.",
   "Select at most {$max} reviewers at a time.",
   "{$name} added to the selected reviewers.",
-  "{$name} removed from the selected reviewers."
+  "{$name} removed from the selected reviewers.",
+  "In the list"
  ],
  "pt_BR": [
   "Designar vários avaliadores",
@@ -27,7 +28,8 @@
   "Não é possível adicionar {$name}: já designado nesta rodada de avaliação ou não é avaliador desta revista.",
   "Selecione no máximo {$max} avaliadores de cada vez.",
   "{$name} entrou na lista de avaliadores selecionados.",
-  "{$name} saiu da lista de avaliadores selecionados."
+  "{$name} saiu da lista de avaliadores selecionados.",
+  "Na lista"
  ],
  "pt": [
   "Atribuir vários revisores",
@@ -42,7 +44,8 @@
   "Não é possível adicionar {$name}: já atribuído nesta ronda de revisão ou não é revisor desta revista.",
   "Selecione no máximo {$max} revisores de cada vez.",
   "{$name} foi adicionado à lista de revisores selecionados.",
-  "{$name} foi retirado da lista de revisores selecionados."
+  "{$name} foi retirado da lista de revisores selecionados.",
+  "Na lista"
  ],
  "es": [
   "Asignar varios revisores",
@@ -57,7 +60,8 @@
   "No se puede añadir a {$name}: ya está asignado en esta ronda de revisión o no es revisor de esta revista.",
   "Seleccione como máximo {$max} revisores a la vez.",
   "{$name} se añadió a los revisores seleccionados.",
-  "{$name} se quitó de los revisores seleccionados."
+  "{$name} se quitó de los revisores seleccionados.",
+  "En la lista"
  ],
  "ca": [
   "Assignar diversos revisors",
@@ -72,7 +76,8 @@
   "No es pot afegir {$name}: ja està assignat en aquesta ronda de revisió o no és revisor d'aquesta revista.",
   "Seleccioneu com a màxim {$max} revisors alhora.",
   "{$name} s'ha afegit als revisors seleccionats.",
-  "{$name} s'ha tret dels revisors seleccionats."
+  "{$name} s'ha tret dels revisors seleccionats.",
+  "A la llista"
  ],
  "gl": [
   "Asignar varios revisores",
@@ -87,7 +92,8 @@
   "Non se pode engadir a {$name}: xa está asignado nesta rolda de revisión ou non é revisor desta revista.",
   "Seleccione como máximo {$max} revisores á vez.",
   "{$name} engadiuse aos revisores seleccionados.",
-  "{$name} quitouse dos revisores seleccionados."
+  "{$name} quitouse dos revisores seleccionados.",
+  "Na lista"
  ],
  "fr": [
   "Assigner plusieurs évaluateurs",
@@ -102,7 +108,8 @@
   "Impossible d'ajouter {$name} : déjà assigné à ce cycle d'évaluation ou n'est pas évaluateur de cette revue.",
   "Sélectionnez au plus {$max} évaluateurs à la fois.",
   "{$name} a été ajouté aux évaluateurs sélectionnés.",
-  "{$name} a été retiré des évaluateurs sélectionnés."
+  "{$name} a été retiré des évaluateurs sélectionnés.",
+  "Dans la liste"
  ],
  "fr_CA": [
   "Assigner plusieurs évaluateurs",
@@ -117,7 +124,8 @@
   "Impossible d'ajouter {$name} : déjà assigné à cette ronde d'évaluation ou n'est pas évaluateur de cette revue.",
   "Sélectionnez au plus {$max} évaluateurs à la fois.",
   "{$name} a été ajouté aux évaluateurs sélectionnés.",
-  "{$name} a été retiré des évaluateurs sélectionnés."
+  "{$name} a été retiré des évaluateurs sélectionnés.",
+  "Dans la liste"
  ],
  "it": [
   "Assegna più revisori",
@@ -132,7 +140,8 @@
   "Impossibile aggiungere {$name}: già assegnato a questo round di revisione o non è revisore di questa rivista.",
   "Seleziona al massimo {$max} revisori alla volta.",
   "{$name} aggiunto ai revisori selezionati.",
-  "{$name} rimosso dai revisori selezionati."
+  "{$name} rimosso dai revisori selezionati.",
+  "Nella lista"
  ],
  "de": [
   "Mehrere Gutachter/innen zuweisen",
@@ -147,7 +156,8 @@
   "{$name} kann nicht hinzugefügt werden: bereits dieser Begutachtungsrunde zugewiesen oder kein/e Gutachter/in dieser Zeitschrift.",
   "Wählen Sie höchstens {$max} Gutachter/innen auf einmal aus.",
   "{$name} wurde zu den ausgewählten Gutachter/innen hinzugefügt.",
-  "{$name} wurde aus den ausgewählten Gutachter/innen entfernt."
+  "{$name} wurde aus den ausgewählten Gutachter/innen entfernt.",
+  "In der Liste"
  ],
  "nl": [
   "Meerdere reviewers toewijzen",
@@ -162,7 +172,8 @@
   "{$name} kan niet worden toegevoegd: al toegewezen aan deze reviewronde of geen reviewer van dit tijdschrift.",
   "Selecteer maximaal {$max} reviewers tegelijk.",
   "{$name} is toegevoegd aan de geselecteerde reviewers.",
-  "{$name} is verwijderd uit de geselecteerde reviewers."
+  "{$name} is verwijderd uit de geselecteerde reviewers.",
+  "In de lijst"
  ],
  "ar": [
   "تعيين عدة محكّمين",
@@ -177,7 +188,8 @@
   "لا يمكن إضافة {$name}: معيّن بالفعل في جولة التحكيم هذه أو ليس محكّمًا في هذه المجلة.",
   "اختر {$max} محكّمين كحد أقصى في كل مرة.",
   "تمت إضافة {$name} إلى المحكّمين المختارين.",
-  "تمت إزالة {$name} من المحكّمين المختارين."
+  "تمت إزالة {$name} من المحكّمين المختارين.",
+  "في القائمة"
  ],
  "az": [
   "Bir neçə rəyçi təyin et",
@@ -192,7 +204,8 @@
   "{$name} əlavə edilə bilməz: artıq bu rəy mərhələsinə təyin edilib və ya bu jurnalın rəyçisi deyil.",
   "Bir dəfəyə ən çox {$max} rəyçi seçin.",
   "{$name} seçilmiş rəyçilərə əlavə edildi.",
-  "{$name} seçilmiş rəyçilərdən çıxarıldı."
+  "{$name} seçilmiş rəyçilərdən çıxarıldı.",
+  "Siyahıda"
  ],
  "bg": [
   "Назначаване на няколко рецензенти",
@@ -207,7 +220,8 @@
   "{$name} не може да бъде добавен: вече е назначен в този кръг на рецензиране или не е рецензент на това списание.",
   "Изберете най-много {$max} рецензенти наведнъж.",
   "{$name} е добавен към избраните рецензенти.",
-  "{$name} е премахнат от избраните рецензенти."
+  "{$name} е премахнат от избраните рецензенти.",
+  "В списъка"
  ],
  "cs": [
   "Přiřadit více recenzentů",
@@ -222,7 +236,8 @@
   "{$name} nelze přidat: již je přiřazen k tomuto kolu recenzí nebo není recenzentem tohoto časopisu.",
   "Vyberte najednou nejvýše {$max} recenzentů.",
   "{$name} byl(a) přidán(a) k vybraným recenzentům.",
-  "{$name} byl(a) odebrán(a) z vybraných recenzentů."
+  "{$name} byl(a) odebrán(a) z vybraných recenzentů.",
+  "V seznamu"
  ],
  "da": [
   "Tildel flere bedømmere",
@@ -237,7 +252,8 @@
   "{$name} kan ikke tilføjes: allerede tildelt denne bedømmelsesrunde eller ikke bedømmer for dette tidsskrift.",
   "Vælg højst {$max} bedømmere ad gangen.",
   "{$name} er føjet til de valgte bedømmere.",
-  "{$name} er fjernet fra de valgte bedømmere."
+  "{$name} er fjernet fra de valgte bedømmere.",
+  "På listen"
  ],
  "el": [
   "Ανάθεση πολλών αξιολογητών",
@@ -252,7 +268,8 @@
   "Δεν είναι δυνατή η προσθήκη του/της {$name}: έχει ήδη ανατεθεί σε αυτόν τον γύρο αξιολόγησης ή δεν είναι αξιολογητής αυτού του περιοδικού.",
   "Επιλέξτε έως {$max} αξιολογητές κάθε φορά.",
   "Ο/Η {$name} προστέθηκε στους επιλεγμένους αξιολογητές.",
-  "Ο/Η {$name} αφαιρέθηκε από τους επιλεγμένους αξιολογητές."
+  "Ο/Η {$name} αφαιρέθηκε από τους επιλεγμένους αξιολογητές.",
+  "Στη λίστα"
  ],
  "eu": [
   "Hainbat ebaluatzaile esleitu",
@@ -267,7 +284,8 @@
   "Ezin da {$name} gehitu: dagoeneko esleituta dago ebaluazio-txanda honetan edo ez da aldizkari honetako ebaluatzailea.",
   "Hautatu gehienez {$max} ebaluatzaile aldi bakoitzean.",
   "{$name} hautatutako ebaluatzaileetara gehitu da.",
-  "{$name} hautatutako ebaluatzaileetatik kendu da."
+  "{$name} hautatutako ebaluatzaileetatik kendu da.",
+  "Zerrendan"
  ],
  "fa": [
   "تعیین چند داور",
@@ -282,7 +300,8 @@
   "افزودن {$name} ممکن نیست: قبلاً در این دور داوری تعیین شده یا داور این مجله نیست.",
   "در هر بار حداکثر {$max} داور انتخاب کنید.",
   "{$name} به داوران انتخاب‌شده افزوده شد.",
-  "{$name} از داوران انتخاب‌شده حذف شد."
+  "{$name} از داوران انتخاب‌شده حذف شد.",
+  "در فهرست"
  ],
  "fi": [
   "Määritä useita arvioijia",
@@ -297,7 +316,8 @@
   "Käyttäjää {$name} ei voi lisätä: on jo määritetty tälle arviointikierrokselle tai ei ole tämän lehden arvioija.",
   "Valitse kerralla enintään {$max} arvioijaa.",
   "{$name} lisättiin valittuihin arvioijiin.",
-  "{$name} poistettiin valituista arvioijista."
+  "{$name} poistettiin valituista arvioijista.",
+  "Listalla"
  ],
  "hu": [
   "Több bíráló kijelölése",
@@ -312,7 +332,8 @@
   "{$name} nem adható hozzá: már ki van jelölve ebben a bírálati körben, vagy nem bírálója ennek a folyóiratnak.",
   "Egyszerre legfeljebb {$max} bírálót válasszon.",
   "{$name} bekerült a kiválasztott bírálók közé.",
-  "{$name} kikerült a kiválasztott bírálók közül."
+  "{$name} kikerült a kiválasztott bírálók közül.",
+  "A listán"
  ],
  "hy": [
   "Նշանակել մի քանի գրախոսների",
@@ -327,7 +348,8 @@
   "{$name}-ին հնարավոր չէ ավելացնել. արդեն նշանակված է գրախոսման այս փուլում կամ այս ամսագրի գրախոս չէ։",
   "Միանգամից ընտրեք առավելագույնը {$max} գրախոս։",
   "{$name}-ն ավելացվեց ընտրված գրախոսներին։",
-  "{$name}-ը հեռացվեց ընտրված գրախոսներից։"
+  "{$name}-ը հեռացվեց ընտրված գրախոսներից։",
+  "Ցանկում"
  ],
  "id": [
   "Tetapkan beberapa reviewer",
@@ -342,7 +364,8 @@
   "{$name} tidak dapat ditambahkan: sudah ditetapkan pada putaran review ini atau bukan reviewer jurnal ini.",
   "Pilih paling banyak {$max} reviewer sekaligus.",
   "{$name} ditambahkan ke reviewer terpilih.",
-  "{$name} dihapus dari reviewer terpilih."
+  "{$name} dihapus dari reviewer terpilih.",
+  "Dalam daftar"
  ],
  "ja": [
   "複数の査読者を割り当て",
@@ -357,7 +380,8 @@
   "{$name}を追加できません。この査読ラウンドに既に割り当てられているか、この誌の査読者ではありません。",
   "一度に選択できる査読者は最大{$max}人です。",
   "{$name} を選択した査読者に追加しました。",
-  "{$name} を選択した査読者から外しました。"
+  "{$name} を選択した査読者から外しました。",
+  "リストに追加済み"
  ],
  "ka": [
   "რამდენიმე რეცენზენტის დანიშვნა",
@@ -372,7 +396,8 @@
   "{$name}-ის დამატება შეუძლებელია: უკვე დანიშნულია რეცენზირების ამ რაუნდში ან არ არის ამ ჟურნალის რეცენზენტი.",
   "ერთ ჯერზე აირჩიეთ არაუმეტეს {$max} რეცენზენტი.",
   "{$name} დაემატა არჩეულ რეცენზენტებს.",
-  "{$name} ამოიშალა არჩეული რეცენზენტებიდან."
+  "{$name} ამოიშალა არჩეული რეცენზენტებიდან.",
+  "სიაშია"
  ],
  "mk": [
   "Доделување повеќе рецензенти",
@@ -387,7 +412,8 @@
   "{$name} не може да се додаде: веќе е доделен во овој круг на рецензија или не е рецензент на ова списание.",
   "Изберете најмногу {$max} рецензенти одеднаш.",
   "{$name} е додаден во избраните рецензенти.",
-  "{$name} е отстранет од избраните рецензенти."
+  "{$name} е отстранет од избраните рецензенти.",
+  "Во списокот"
  ],
  "ms": [
   "Tugaskan beberapa penilai",
@@ -402,7 +428,8 @@
   "{$name} tidak boleh ditambah: sudah ditugaskan dalam pusingan penilaian ini atau bukan penilai jurnal ini.",
   "Pilih paling banyak {$max} penilai pada satu masa.",
   "{$name} ditambah kepada penilai terpilih.",
-  "{$name} dikeluarkan daripada penilai terpilih."
+  "{$name} dikeluarkan daripada penilai terpilih.",
+  "Dalam senarai"
  ],
  "nb_NO": [
   "Tildel flere fagfellevurderere",
@@ -417,7 +444,8 @@
   "{$name} kan ikke legges til: allerede tildelt denne vurderingsrunden eller ikke fagfellevurderer for dette tidsskriftet.",
   "Velg høyst {$max} fagfellevurderere om gangen.",
   "{$name} er lagt til blant de valgte fagfellevurdererne.",
-  "{$name} er fjernet fra de valgte fagfellevurdererne."
+  "{$name} er fjernet fra de valgte fagfellevurdererne.",
+  "På listen"
  ],
  "pl": [
   "Przydziel wielu recenzentów",
@@ -432,7 +460,8 @@
   "Nie można dodać {$name}: już przydzielony do tej rundy recenzji lub nie jest recenzentem tego czasopisma.",
   "Wybierz jednorazowo najwyżej {$max} recenzentów.",
   "Dodano {$name} do wybranych recenzentów.",
-  "Usunięto {$name} z wybranych recenzentów."
+  "Usunięto {$name} z wybranych recenzentów.",
+  "Na liście"
  ],
  "ro": [
   "Atribuie mai mulți recenzenți",
@@ -447,7 +476,8 @@
   "{$name} nu poate fi adăugat: este deja atribuit acestei runde de evaluare sau nu este recenzent al acestei reviste.",
   "Selectați cel mult {$max} recenzenți odată.",
   "{$name} a fost adăugat la recenzenții selectați.",
-  "{$name} a fost eliminat din recenzenții selectați."
+  "{$name} a fost eliminat din recenzenții selectați.",
+  "În listă"
  ],
  "ru": [
   "Назначение нескольких рецензентов",
@@ -462,7 +492,8 @@
   "Невозможно добавить {$name}: уже назначен в этом раунде рецензирования или не является рецензентом этого журнала.",
   "Выбирайте не более {$max} рецензентов за раз.",
   "{$name} добавлен(а) к выбранным рецензентам.",
-  "{$name} удалён(а) из выбранных рецензентов."
+  "{$name} удалён(а) из выбранных рецензентов.",
+  "В списке"
  ],
  "sl": [
   "Dodeli več recenzentov",
@@ -477,7 +508,8 @@
   "{$name} ni mogoče dodati: je že dodeljen temu krogu recenzij ali ni recenzent te revije.",
   "Naenkrat izberite največ {$max} recenzentov.",
   "{$name} je dodan med izbrane recenzente.",
-  "{$name} je odstranjen iz izbranih recenzentov."
+  "{$name} je odstranjen iz izbranih recenzentov.",
+  "Na seznamu"
  ],
  "sr_Latn": [
   "Dodeli više recenzenata",
@@ -492,7 +524,8 @@
   "{$name} ne može biti dodat: već je dodeljen ovom krugu recenzije ili nije recenzent ovog časopisa.",
   "Izaberite najviše {$max} recenzenata odjednom.",
   "{$name} je dodat među izabrane recenzente.",
-  "{$name} je uklonjen iz izabranih recenzenata."
+  "{$name} je uklonjen iz izabranih recenzenata.",
+  "Na listi"
  ],
  "sv": [
   "Tilldela flera granskare",
@@ -507,7 +540,8 @@
   "{$name} kan inte läggas till: redan tilldelad denna granskningsomgång eller inte granskare för denna tidskrift.",
   "Välj högst {$max} granskare åt gången.",
   "{$name} har lagts till bland de valda granskarna.",
-  "{$name} har tagits bort från de valda granskarna."
+  "{$name} har tagits bort från de valda granskarna.",
+  "På listan"
  ],
  "tr": [
   "Birden çok hakem ata",
@@ -522,7 +556,8 @@
   "{$name} eklenemiyor: bu değerlendirme turuna zaten atanmış veya bu derginin hakemi değil.",
   "Bir kerede en fazla {$max} hakem seçin.",
   "{$name} seçilen hakemlere eklendi.",
-  "{$name} seçilen hakemlerden çıkarıldı."
+  "{$name} seçilen hakemlerden çıkarıldı.",
+  "Listede"
  ],
  "uk": [
   "Призначення кількох рецензентів",
@@ -537,7 +572,8 @@
   "Неможливо додати {$name}: уже призначено в цьому раунді рецензування або не є рецензентом цього журналу.",
   "Вибирайте не більше {$max} рецензентів за раз.",
   "{$name} додано до вибраних рецензентів.",
-  "{$name} вилучено з вибраних рецензентів."
+  "{$name} вилучено з вибраних рецензентів.",
+  "У списку"
  ],
  "vi": [
   "Phân công nhiều người phản biện",
@@ -552,7 +588,8 @@
   "Không thể thêm {$name}: đã được phân công trong vòng phản biện này hoặc không phải người phản biện của tạp chí này.",
   "Mỗi lần chỉ chọn tối đa {$max} người phản biện.",
   "Đã thêm {$name} vào danh sách người phản biện đã chọn.",
-  "Đã bỏ {$name} khỏi danh sách người phản biện đã chọn."
+  "Đã bỏ {$name} khỏi danh sách người phản biện đã chọn.",
+  "Trong danh sách"
  ],
  "zh_Hans": [
   "指派多位审稿人",
@@ -567,6 +604,7 @@
   "无法添加{$name}：已被指派到本轮审稿，或不是本刊的审稿人。",
   "每次最多选择{$max}位审稿人。",
   "已将 {$name} 加入已选审稿人。",
-  "已将 {$name} 移出已选审稿人。"
+  "已将 {$name} 移出已选审稿人。",
+  "已在列表中"
  ]
 }

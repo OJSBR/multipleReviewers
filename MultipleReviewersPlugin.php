@@ -121,6 +121,7 @@ class MultipleReviewersPlugin extends GenericPlugin
                 'remove' => __('common.remove'),
                 'removeName' => __('plugins.generic.multipleReviewers.removeName'),
                 'added' => __('plugins.generic.multipleReviewers.added'),
+                'inList' => __('plugins.generic.multipleReviewers.inList'),
                 'removed' => __('plugins.generic.multipleReviewers.removed'),
             ],
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP);

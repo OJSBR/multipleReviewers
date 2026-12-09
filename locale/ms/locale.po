@@ -58,3 +58,7 @@ msgstr "{$name} ditambah kepada penilai terpilih."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} dikeluarkan daripada penilai terpilih."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Dalam senarai"

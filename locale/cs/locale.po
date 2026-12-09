@@ -58,3 +58,7 @@ msgstr "{$name} byl(a) přidán(a) k vybraným recenzentům."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} byl(a) odebrán(a) z vybraných recenzentů."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "V seznamu"

@@ -58,3 +58,7 @@ msgstr "{$name} er føjet til de valgte bedømmere."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} er fjernet fra de valgte bedømmere."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "På listen"

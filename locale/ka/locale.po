@@ -58,3 +58,7 @@ msgstr "{$name} დაემატა არჩეულ რეცენზე�
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} ამოიშალა არჩეული რეცენზენტებიდან."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "სიაშია"

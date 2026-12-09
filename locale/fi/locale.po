@@ -58,3 +58,7 @@ msgstr "{$name} lisättiin valittuihin arvioijiin."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} poistettiin valituista arvioijista."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Listalla"

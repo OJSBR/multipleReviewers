@@ -16,7 +16,9 @@
  *
  * In the form, the core reviewer search announces each reviewer chosen with
  * "Select" on pkp.eventBus (`selected:reviewer`); the reviewer is added to the
- * list instead of replacing the previous one.
+ * list instead of replacing the previous one. The reviewers of the list are
+ * marked in the search results ("In the list", in place of "Select"), also
+ * after a new search or page of results.
  */
 (function () {
 	'use strict';
@@ -68,6 +70,101 @@
 					status.textContent = text;
 				}, 50);
 			}
+
+			// ---- Reviewers of the list, marked in the search results ----
+
+			var root = form.closest('.multipleReviewers') || form.parentNode;
+			var names = {};
+
+			/** The name of a reviewer of the results: the text of its title, without badges and stars. */
+			function nameOf(result) {
+				var title = result.querySelector('.listPanel__itemTitle');
+				if (!title) {
+					return '';
+				}
+				return Array.prototype.filter.call(title.childNodes, function (node) {
+					return node.nodeType === 3;
+				}).map(function (node) {
+					return node.textContent;
+				}).join(' ').replace(/\s+/g, ' ').trim();
+			}
+
+			function results() {
+				return Array.prototype.filter.call(root.querySelectorAll('.listPanel__item--reviewer'), function (result) {
+					return !box.contains(result);
+				});
+			}
+
+			function isPicked(name) {
+				return Object.keys(names).some(function (id) {
+					return names[id] === name;
+				});
+			}
+
+			function mark() {
+				results().forEach(function (result) {
+					var actions = result.querySelector('.listPanel__itemActions');
+					if (isPicked(nameOf(result))) {
+						result.setAttribute('data-mr-picked', '');
+						if (actions) {
+							actions.setAttribute('data-mr-label', i18n.inList || 'In the list');
+						}
+					} else {
+						result.removeAttribute('data-mr-picked');
+					}
+				});
+			}
+
+			/** A short highlight, for the eye to follow what changed. */
+			function flash(element, attribute) {
+				element.removeAttribute(attribute);
+				void element.offsetWidth;
+				element.setAttribute(attribute, '');
+				window.setTimeout(function () {
+					element.removeAttribute(attribute);
+				}, 1200);
+			}
+
+			/** The result just picked loses its button: keyboard users go on to the next reviewer to select. */
+			function keepFocus(picked) {
+				var active = document.activeElement;
+				if (active && active !== document.body && picked && !picked.contains(active)) {
+					return;
+				}
+				var all = results();
+				var start = picked ? all.indexOf(picked) : -1;
+				for (var i = 1; i <= all.length; i++) {
+					var next = all[(start + i) % all.length];
+					var button = next && !next.hasAttribute('data-mr-picked') ? next.querySelector('.listPanel__itemActions > .pkpButton') : null;
+					if (button) {
+						button.focus();
+						return;
+					}
+				}
+			}
+
+			var lastClicked = null;
+			root.addEventListener('click', function (event) {
+				var button = event.target.closest && event.target.closest('.listPanel__itemActions > .pkpButton');
+				lastClicked = button ? button.closest('.listPanel__item--reviewer') : null;
+			}, true);
+
+			var pending = false;
+			var observer = new MutationObserver(function () {
+				if (pending) {
+					return;
+				}
+				pending = true;
+				window.requestAnimationFrame(function () {
+					pending = false;
+					if (!document.body.contains(form)) {
+						observer.disconnect();
+						return;
+					}
+					mark();
+				});
+			});
+			observer.observe(root, {childList: true, subtree: true});
 
 			function text(html) {
 				return String(html || '').replace(/<[^>]*>|&nbsp;|\s/g, '');
@@ -143,7 +240,17 @@
 				item.appendChild(input);
 				removeButton(item, name);
 				list.appendChild(item);
+				names[id] = name;
 				refresh();
+				mark();
+				flash(item, 'data-mr-new');
+				flash(count, 'data-mr-pop');
+				var picked = lastClicked && document.body.contains(lastClicked) ? lastClicked : null;
+				lastClicked = null;
+				if (picked) {
+					flash(picked, 'data-mr-new');
+				}
+				keepFocus(picked);
 				if (first) {
 					setMessage(id);
 				}
@@ -162,8 +269,11 @@
 				// Keyboard users keep their place: the next reviewer, the previous one or the heading.
 				var next = item.nextElementSibling || item.previousElementSibling;
 				var name = item.querySelector('.multipleReviewers__name');
+				delete names[item.getAttribute('data-id')];
 				item.parentNode.removeChild(item);
 				refresh();
+				mark();
+				flash(count, 'data-mr-pop');
 				announce(format(i18n.removed, {name: name ? name.textContent : ''}));
 				var focus = next ? next.querySelector('.multipleReviewers__remove') : box.querySelector('.multipleReviewers__heading');
 				if (focus) {
@@ -180,7 +290,12 @@
 				add(reviewer);
 			};
 			pkp.eventBus.$on('selected:reviewer', listener);
+			Array.prototype.forEach.call(list.querySelectorAll('.multipleReviewers__item'), function (item) {
+				var label = item.querySelector('.multipleReviewers__name');
+				names[item.getAttribute('data-id')] = label ? label.textContent : '';
+			});
 			refresh();
+			mark();
 		}
 	};
 

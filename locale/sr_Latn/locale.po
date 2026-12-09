@@ -58,3 +58,7 @@ msgstr "{$name} je dodat među izabrane recenzente."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} je uklonjen iz izabranih recenzenata."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Na listi"

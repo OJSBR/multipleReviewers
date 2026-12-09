@@ -58,3 +58,7 @@ msgstr "{$name} به داوران انتخاب‌شده افزوده شد."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} از داوران انتخاب‌شده حذف شد."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "در فهرست"

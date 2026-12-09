@@ -58,3 +58,7 @@ msgstr "{$name} hautatutako ebaluatzaileetara gehitu da."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} hautatutako ebaluatzaileetatik kendu da."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Zerrendan"

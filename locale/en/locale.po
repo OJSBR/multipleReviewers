@@ -45,3 +45,6 @@ msgstr "{$name} added to the selected reviewers."
 
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} removed from the selected reviewers."
+
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "In the list"

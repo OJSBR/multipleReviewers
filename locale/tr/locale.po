@@ -58,3 +58,7 @@ msgstr "{$name} seçilen hakemlere eklendi."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} seçilen hakemlerden çıkarıldı."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Listede"

@@ -58,3 +58,7 @@ msgstr "{$name} を選択した査読者に追加しました。"
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} を選択した査読者から外しました。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "リストに追加済み"

@@ -58,3 +58,7 @@ msgstr "{$name} er lagt til blant de valgte fagfellevurdererne."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} er fjernet fra de valgte fagfellevurdererne."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "På listen"

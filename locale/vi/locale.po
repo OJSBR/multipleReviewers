@@ -58,3 +58,7 @@ msgstr "Đã thêm {$name} vào danh sách người phản biện đã chọn."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "Đã bỏ {$name} khỏi danh sách người phản biện đã chọn."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Trong danh sách"

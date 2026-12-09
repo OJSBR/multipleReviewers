@@ -58,3 +58,7 @@ msgstr "{$name} seçilmiş rəyçilərə əlavə edildi."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} seçilmiş rəyçilərdən çıxarıldı."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Siyahıda"

@@ -58,3 +58,7 @@ msgstr "Dodano {$name} do wybranych recenzentów."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "Usunięto {$name} z wybranych recenzentów."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Na liście"

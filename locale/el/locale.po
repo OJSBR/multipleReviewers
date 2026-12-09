@@ -58,3 +58,7 @@ msgstr "Ο/Η {$name} προστέθηκε στους επιλεγμένους �
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "Ο/Η {$name} αφαιρέθηκε από τους επιλεγμένους αξιολογητές."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Στη λίστα"

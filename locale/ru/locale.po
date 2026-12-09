@@ -58,3 +58,7 @@ msgstr "{$name} добавлен(а) к выбранным рецензента�
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} удалён(а) из выбранных рецензентов."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "В списке"

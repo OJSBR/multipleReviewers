@@ -58,3 +58,7 @@ msgstr "{$name}-ն ավելացվեց ընտրված գրախոսներին։"
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name}-ը հեռացվեց ընտրված գրախոսներից։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Ցանկում"

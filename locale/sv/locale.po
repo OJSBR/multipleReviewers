@@ -58,3 +58,7 @@ msgstr "{$name} har lagts till bland de valda granskarna."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} har tagits bort från de valda granskarna."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "På listan"

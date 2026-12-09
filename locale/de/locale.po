@@ -45,3 +45,6 @@ msgstr "{$name} wurde zu den ausgewählten Gutachter/innen hinzugefügt."
 
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} wurde aus den ausgewählten Gutachter/innen entfernt."
+
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "In der Liste"

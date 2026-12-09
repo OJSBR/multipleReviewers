@@ -58,3 +58,7 @@ msgstr "{$name} ditambahkan ke reviewer terpilih."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} dihapus dari reviewer terpilih."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "Dalam daftar"

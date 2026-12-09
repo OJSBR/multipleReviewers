@@ -58,3 +58,7 @@ msgstr "已将 {$name} 加入已选审稿人。"
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "已将 {$name} 移出已选审稿人。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "已在列表中"

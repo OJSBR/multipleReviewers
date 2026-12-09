@@ -171,7 +171,9 @@ describe('Multiple Reviewers plugin', function() {
 		cy.get('.multipleReviewers .listPanel__item', {timeout: 60000}).should('have.length.greaterThan', 0);
 	};
 
-	const selectButtons = () => cy.get('.multipleReviewers .listPanel__item button').filter(':contains("Select Reviewer")').not(':disabled');
+	// "Select Reviewer" of the results that are not in the list yet: the plugin hides it on the others.
+	const selectButtons = () => cy.get('.multipleReviewers .listPanel__item--reviewer:not([data-mr-picked]) .listPanel__itemActions > button').filter(':contains("Select Reviewer")').not(':disabled');
+	const picked = () => cy.get('.multipleReviewers .listPanel__item--reviewer[data-mr-picked]');
 
 	before(function() {
 		cy.request({url: pageUrl(''), timeout: 180000, failOnStatusCode: false});
@@ -203,7 +205,7 @@ describe('Multiple Reviewers plugin', function() {
 		});
 	});
 
-	it('Adds the selected reviewers to the list, once each, and removes them', function() {
+	it('Adds the selected reviewers to the list, once each, marks them in the results and removes them', function() {
 		login(adminUser, adminPassword);
 		findTarget().then((submission) => {
 			openWorkflow(submission.id);
@@ -211,12 +213,28 @@ describe('Multiple Reviewers plugin', function() {
 			selectButtons().should('have.length.greaterThan', 1);
 			selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '1');
-			selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
+
+			// The reviewer is marked in the results, with "In the list" in place of "Select Reviewer".
+			picked().should('have.length', 1);
+			picked().find('.listPanel__itemActions > .pkpButton').should('not.be.visible');
+			picked().find('.listPanel__itemActions').should('have.attr', 'data-mr-label', 'In the list');
+
+			// The same reviewer announced again is not added twice.
+			cy.get('.multipleReviewers input[name="reviewerIds[]"]').first().invoke('val').then((id) => {
+				cy.window().then((win) => {
+					win.pkp.eventBus.$emit('selected:reviewer', {id: Number(id), fullName: 'Again'});
+				});
+			});
 			cy.get('.multipleReviewers__count').should('have.text', '1');
-			selectButtons().eq(1).scrollIntoView({offset: {top: -250, left: 0}}).click();
+
+			selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '2');
+			picked().should('have.length', 2);
+
+			// Removed from the list: the reviewer can be selected again.
 			cy.get('.multipleReviewers__item').last().find('.multipleReviewers__remove').scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '1');
+			picked().should('have.length', 1);
 			cy.get('.multipleReviewers__status').should('not.be.empty');
 		});
 	});

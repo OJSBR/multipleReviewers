@@ -58,3 +58,7 @@ msgstr "تمت إضافة {$name} إلى المحكّمين المختارين."
 #, fuzzy
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "تمت إزالة {$name} من المحكّمين المختارين."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "في القائمة"

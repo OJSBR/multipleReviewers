@@ -45,3 +45,6 @@ msgstr "{$name} s'ha afegit als revisors seleccionats."
 
 msgid "plugins.generic.multipleReviewers.removed"
 msgstr "{$name} s'ha tret dels revisors seleccionats."
+
+msgid "plugins.generic.multipleReviewers.inList"
+msgstr "A la llista"
