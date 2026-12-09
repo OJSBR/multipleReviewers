@@ -120,18 +120,28 @@ describe('Multiple Reviewers plugin', function() {
 	// ---- end of helpers ----
 
 
-	// A submission in the review stage with an open review round, found through the API.
+	// A submission in the review stage with a review round, found through the API. The list of
+	// submissions has no review rounds (they are not in its summary): each candidate is read in full.
 	let target = null;
 	const findTarget = () => {
 		if (target) {
 			return cy.wrap(target, {log: false});
 		}
 		return api(pageUrl('api/v1/submissions?stageIds=3&status=1&count=100')).then((data) => {
-			const submission = (data.items || []).find((item) => item.stageId === 3 && (item.reviewRounds || []).some((round) => round.stageId === 3));
-			expect(submission, 'a submission in review').to.exist;
-			const rounds = submission.reviewRounds.filter((round) => round.stageId === 3);
-			target = {id: submission.id, stageId: 3, reviewRoundId: rounds[rounds.length - 1].id};
-			return target;
+			const ids = (data.items || []).filter((item) => item.stageId === 3).map((item) => item.id);
+			expect(ids, 'submissions in review').to.not.be.empty;
+			const next = (index) => {
+				expect(index, 'a submission in review with a review round').to.be.lessThan(ids.length);
+				return api(pageUrl('api/v1/submissions/' + ids[index])).then((submission) => {
+					const rounds = (submission.reviewRounds || []).filter((round) => round.stageId === 3);
+					if (!rounds.length) {
+						return next(index + 1);
+					}
+					target = {id: submission.id, stageId: 3, reviewRoundId: rounds[rounds.length - 1].id};
+					return target;
+				});
+			};
+			return next(0);
 		});
 	};
 
@@ -162,7 +172,12 @@ describe('Multiple Reviewers plugin', function() {
 		enablePlugin(row);
 		findTarget().then((submission) => {
 			openWorkflow(submission.id);
-			cy.contains('button', 'Add multiple reviewers').prev().should('contain', 'Add Reviewer');
+			cy.get('[data-cy="reviewer-manager"] button').should(($buttons) => {
+				const labels = $buttons.toArray().map((button) => button.innerText.trim());
+				const core = labels.indexOf('Add Reviewer');
+				expect(core, '"Add Reviewer"').to.be.at.least(0);
+				expect(labels[core + 1], 'the button right after "Add Reviewer"').to.eq('Add multiple reviewers');
+			});
 		});
 	});
 
