@@ -4,11 +4,9 @@ permissions:
   contents: read
 jobs:
   multipleReviewers:
-    runs-on: [self-hosted, cronos]
+    runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      # The runner of cronos shares the server with sites: two builds of OJS at a time at most.
-      max-parallel: 2
       matrix:
         include:
           - application: ojs
