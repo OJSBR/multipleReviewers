@@ -152,14 +152,14 @@ describe('Multiple Reviewers plugin', function() {
 	const openWorkflow = (submissionId) => {
 		cy.visit(pageUrl('dashboard/editorial') + '?workflowSubmissionId=' + submissionId + '&reload=' + Date.now());
 		// The workflow scrolls inside its own panel: the button may be below the fold.
-		cy.contains('button', 'Add multiple reviewers', {timeout: 60000}).scrollIntoView().should('be.visible');
+		cy.contains('button', 'Add multiple reviewers', {timeout: 60000}).should('exist');
 	};
 
 	const openForm = () => {
-		cy.contains('button', 'Add multiple reviewers').scrollIntoView().click();
-		cy.get('.multipleReviewers', {timeout: 60000}).should('be.visible');
+		cy.contains('button', 'Add multiple reviewers').scrollIntoView({offset: {top: -250, left: 0}}).click();
+		// The form is taller than the side panel: Cypress does not count it as visible.
+		cy.get('.multipleReviewers', {timeout: 60000}).should('exist');
 		cy.get('.multipleReviewers .listPanel__item', {timeout: 60000}).should('have.length.greaterThan', 0);
-		cy.get('.multipleReviewers').scrollIntoView();
 	};
 
 	const selectButtons = () => cy.get('.multipleReviewers .listPanel__item button').filter(':contains("Select Reviewer")').not(':disabled');
@@ -188,7 +188,7 @@ describe('Multiple Reviewers plugin', function() {
 		findTarget().then((submission) => {
 			openWorkflow(submission.id);
 			openForm();
-			cy.get('.multipleReviewers form button[type="submit"]').filter(':contains("Add reviewers")').scrollIntoView().click();
+			cy.get('.multipleReviewers form button[type="submit"]').filter(':contains("Add reviewers")').scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers #formErrors, .multipleReviewers .pkp_form_error', {timeout: 30000}).should('exist').and('not.be.empty');
 			cy.get('.multipleReviewers__count').should('have.text', '0');
 		});
@@ -200,13 +200,13 @@ describe('Multiple Reviewers plugin', function() {
 			openWorkflow(submission.id);
 			openForm();
 			selectButtons().should('have.length.greaterThan', 1);
-			selectButtons().eq(0).scrollIntoView().click();
+			selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '1');
-			selectButtons().eq(0).scrollIntoView().click();
+			selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '1');
-			selectButtons().eq(1).scrollIntoView().click();
+			selectButtons().eq(1).scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '2');
-			cy.get('.multipleReviewers__item').last().find('.multipleReviewers__remove').scrollIntoView().click();
+			cy.get('.multipleReviewers__item').last().find('.multipleReviewers__remove').scrollIntoView({offset: {top: -250, left: 0}}).click();
 			cy.get('.multipleReviewers__count').should('have.text', '1');
 			cy.get('.multipleReviewers__status').should('not.be.empty');
 		});
@@ -219,11 +219,11 @@ describe('Multiple Reviewers plugin', function() {
 				openWorkflow(submission.id);
 				openForm();
 				const names = [];
-				selectButtons().eq(0).scrollIntoView().click();
-				selectButtons().eq(1).scrollIntoView().click();
+				selectButtons().eq(0).scrollIntoView({offset: {top: -250, left: 0}}).click();
+				selectButtons().eq(1).scrollIntoView({offset: {top: -250, left: 0}}).click();
 				cy.get('.multipleReviewers__count').should('have.text', '2');
 				cy.get('.multipleReviewers__name').each(($name) => names.push($name.text().trim()));
-				cy.get('.multipleReviewers form button[type="submit"]').filter(':contains("Add reviewers")').scrollIntoView().click();
+				cy.get('.multipleReviewers form button[type="submit"]').filter(':contains("Add reviewers")').scrollIntoView({offset: {top: -250, left: 0}}).click();
 				cy.get('.multipleReviewers', {timeout: 60000}).should('not.exist');
 				reviewAssignments(submission.id).then((after) => {
 					expect(after, 'review assignments').to.have.length(before.length + 2);
