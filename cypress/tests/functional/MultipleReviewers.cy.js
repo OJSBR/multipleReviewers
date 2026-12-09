@@ -120,25 +120,34 @@ describe('Multiple Reviewers plugin', function() {
 	// ---- end of helpers ----
 
 
-	// A submission in the review stage with a review round, found through the API. The list of
-	// submissions has no review rounds (they are not in its summary): each candidate is read in full.
+	// The submission in the review stage whose last review round has the fewest reviewers, so
+	// that there are reviewers left to select. The list of submissions has no review rounds (they
+	// are not in its summary): each candidate is read in full.
 	let target = null;
 	const findTarget = () => {
 		if (target) {
 			return cy.wrap(target, {log: false});
 		}
 		return api(pageUrl('api/v1/submissions?stageIds=3&status=1&count=100')).then((data) => {
-			const ids = (data.items || []).filter((item) => item.stageId === 3).map((item) => item.id);
+			const ids = (data.items || []).filter((item) => item.stageId === 3).map((item) => item.id).slice(0, 20);
 			expect(ids, 'submissions in review').to.not.be.empty;
+			let best = null;
 			const next = (index) => {
-				expect(index, 'a submission in review with a review round').to.be.lessThan(ids.length);
+				if (index >= ids.length) {
+					expect(best, 'a submission in review with a review round').to.exist;
+					target = best.target;
+					return target;
+				}
 				return api(pageUrl('api/v1/submissions/' + ids[index])).then((submission) => {
 					const rounds = (submission.reviewRounds || []).filter((round) => round.stageId === 3);
-					if (!rounds.length) {
-						return next(index + 1);
+					if (rounds.length) {
+						const roundId = rounds[rounds.length - 1].id;
+						const assigned = (submission.reviewAssignments || []).filter((assignment) => assignment.reviewRoundId === roundId).length;
+						if (!best || assigned < best.assigned) {
+							best = {assigned: assigned, target: {id: submission.id, stageId: 3, reviewRoundId: roundId}};
+						}
 					}
-					target = {id: submission.id, stageId: 3, reviewRoundId: rounds[rounds.length - 1].id};
-					return target;
+					return next(index + 1);
 				});
 			};
 			return next(0);
