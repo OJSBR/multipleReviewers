@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: el\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Ανάθεση πολλών αξιολογητών"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Προσθέτει το κουμπί «Προσθήκη πολλών αξιολογητών» στο στάδιο αξιολόγησης, ώστε να επιλέγονται πολλοί αξιολογητές μαζί και να αποστέλλεται σε καθέναν το αίτημα αξιολόγησης με το ίδιο μήνυμα, τις ίδιες προθεσμίες και τον ίδιο τύπο αξιολόγησης."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Προσθήκη πολλών αξιολογητών"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Αναζητήστε τους αξιολογητές παρακάτω και πατήστε «{$select}» σε καθέναν που θέλετε να προσκαλέσετε. Προστίθενται στη λίστα των επιλεγμένων αξιολογητών και ανατίθενται όλοι κατά την αποθήκευση."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Επιλεγμένοι αξιολογητές"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Δεν έχει επιλεγεί ακόμη αξιολογητής."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Αφαίρεση {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Το ίδιο μήνυμα, οι ίδιες προθεσμίες και ο ίδιος τύπος αξιολόγησης ισχύουν για όλους. Κάθε αξιολογητής λαμβάνει δικό του email, με το όνομά του και δικό του σύνδεσμο πρόσβασης."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Προσθήκη αξιολογητών"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Δεν είναι δυνατή η προσθήκη του/της {$name}: έχει ήδη ανατεθεί σε αυτόν τον γύρο αξιολόγησης ή δεν είναι αξιολογητής αυτού του περιοδικού."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Επιλέξτε έως {$max} αξιολογητές κάθε φορά."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "Ο/Η {$name} προστέθηκε στους επιλεγμένους αξιολογητές."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "Ο/Η {$name} αφαιρέθηκε από τους επιλεγμένους αξιολογητές."

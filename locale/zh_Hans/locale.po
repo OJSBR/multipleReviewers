@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: zh_Hans\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "指派多位审稿人"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "在审稿阶段添加“添加多位审稿人”按钮，可一次选择多位审稿人，并以相同的消息、相同的期限和相同的审稿方式向每位审稿人发送审稿邀请。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "添加多位审稿人"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "在下方搜索审稿人，并对每位要邀请的审稿人点击“{$select}”。他们会被加入已选审稿人列表，保存时全部完成指派。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "已选审稿人"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "尚未选择审稿人。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "移除{$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "所有审稿人使用相同的消息、相同的期限和相同的审稿方式。每位审稿人都会收到单独的邮件，其中包含本人姓名和专属访问链接。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "添加审稿人"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "无法添加{$name}：已被指派到本轮审稿，或不是本刊的审稿人。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "每次最多选择{$max}位审稿人。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "已将 {$name} 加入已选审稿人。"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "已将 {$name} 移出已选审稿人。"

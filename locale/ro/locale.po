@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ro\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Atribuie mai mulți recenzenți"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Adaugă butonul „Adaugă mai mulți recenzenți” în etapa de evaluare, pentru a alege mai mulți recenzenți deodată și a trimite fiecăruia cererea de evaluare, cu același mesaj, aceleași termene și același tip de evaluare."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Adaugă mai mulți recenzenți"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Căutați recenzenții mai jos și faceți clic pe „{$select}” la fiecare persoană pe care doriți să o invitați. Sunt adăugați în lista recenzenților selectați și toți sunt atribuiți la salvare."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Recenzenți selectați"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Niciun recenzent selectat încă."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Elimină {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Același mesaj, aceleași termene și același tip de evaluare se aplică tuturor. Fiecare recenzent primește propriul e-mail, cu numele său și propriul link de acces."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Adaugă recenzenții"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} nu poate fi adăugat: este deja atribuit acestei runde de evaluare sau nu este recenzent al acestei reviste."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Selectați cel mult {$max} recenzenți odată."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} a fost adăugat la recenzenții selectați."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} a fost eliminat din recenzenții selectați."

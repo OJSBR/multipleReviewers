@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: cs\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Přiřadit více recenzentů"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Přidá do fáze recenzního řízení tlačítko „Přidat více recenzentů“, aby bylo možné vybrat více recenzentů najednou a každému poslat žádost o recenzi se stejnou zprávou, stejnými termíny a stejným typem recenze."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Přidat více recenzentů"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Vyhledejte recenzenty níže a u každého, koho chcete pozvat, klikněte na „{$select}“. Přidají se do seznamu vybraných recenzentů a při uložení se přiřadí všichni."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Vybraní recenzenti"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Zatím nebyl vybrán žádný recenzent."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Odebrat {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Pro všechny platí stejná zpráva, stejné termíny a stejný typ recenze. Každý recenzent dostane vlastní e-mail se svým jménem a vlastním přístupovým odkazem."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Přidat recenzenty"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} nelze přidat: již je přiřazen k tomuto kolu recenzí nebo není recenzentem tohoto časopisu."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Vyberte najednou nejvýše {$max} recenzentů."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} byl(a) přidán(a) k vybraným recenzentům."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} byl(a) odebrán(a) z vybraných recenzentů."

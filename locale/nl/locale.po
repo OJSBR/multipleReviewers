@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: nl\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Meerdere reviewers toewijzen"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Voegt de knop \"Meerdere reviewers toevoegen\" toe aan de reviewfase, om meerdere reviewers tegelijk te kiezen en ieder het reviewverzoek te sturen, met hetzelfde bericht, dezelfde termijnen en hetzelfde reviewtype."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Meerdere reviewers toevoegen"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Zoek hieronder de reviewers en klik bij iedereen die u wilt uitnodigen op \"{$select}\". Ze worden toegevoegd aan de lijst met geselecteerde reviewers en bij het opslaan allemaal toegewezen."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Geselecteerde reviewers"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Nog geen reviewer geselecteerd."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "{$name} verwijderen"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Hetzelfde bericht, dezelfde termijnen en hetzelfde reviewtype gelden voor iedereen. Elke reviewer ontvangt een eigen e-mail, met de eigen naam en een eigen toegangslink."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Reviewers toevoegen"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} kan niet worden toegevoegd: al toegewezen aan deze reviewronde of geen reviewer van dit tijdschrift."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Selecteer maximaal {$max} reviewers tegelijk."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} is toegevoegd aan de geselecteerde reviewers."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} is verwijderd uit de geselecteerde reviewers."

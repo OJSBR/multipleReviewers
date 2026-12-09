@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: en\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Assign multiple reviewers"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Adds the button \"Add multiple reviewers\" to the review stage, to select several reviewers at once and send each of them the review request, with the same message, dates and review type."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Add multiple reviewers"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Search the reviewers below and click \"{$select}\" on each one you want to invite. They are added to the list of selected reviewers, and all of them are assigned when you save."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Selected reviewers"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "No reviewer selected yet."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Remove {$name}"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "The same message, dates and review type are used for every reviewer. Each one receives their own email, with their name and their own access link."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Add reviewers"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} cannot be added: already assigned to this review round or not a reviewer of this journal."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Select at most {$max} reviewers at a time."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} added to the selected reviewers."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} removed from the selected reviewers."

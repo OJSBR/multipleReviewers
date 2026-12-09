@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: vi\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Phân công nhiều người phản biện"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Thêm nút \"Thêm nhiều người phản biện\" vào giai đoạn phản biện, để chọn nhiều người phản biện cùng lúc và gửi yêu cầu phản biện cho từng người, với cùng thông điệp, cùng thời hạn và cùng hình thức phản biện."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Thêm nhiều người phản biện"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Tìm người phản biện bên dưới và nhấp \"{$select}\" ở mỗi người bạn muốn mời. Họ được thêm vào danh sách người phản biện đã chọn, và tất cả được phân công khi bạn lưu."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Người phản biện đã chọn"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Chưa chọn người phản biện nào."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Xóa {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Cùng một thông điệp, cùng thời hạn và cùng hình thức phản biện được dùng cho tất cả. Mỗi người phản biện nhận email riêng, với tên và liên kết truy cập riêng của mình."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Thêm người phản biện"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Không thể thêm {$name}: đã được phân công trong vòng phản biện này hoặc không phải người phản biện của tạp chí này."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Mỗi lần chỉ chọn tối đa {$max} người phản biện."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "Đã thêm {$name} vào danh sách người phản biện đã chọn."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "Đã bỏ {$name} khỏi danh sách người phản biện đã chọn."

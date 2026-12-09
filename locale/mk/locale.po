@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: mk\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Доделување повеќе рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Го додава копчето „Додај повеќе рецензенти“ во фазата на рецензија, за да се изберат повеќе рецензенти одеднаш и на секој да му се испрати барање за рецензија со иста порака, исти рокови и ист вид рецензија."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Додај повеќе рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Пребарајте ги рецензентите подолу и кликнете „{$select}“ кај секој што сакате да го поканите. Тие се додаваат во листата на избрани рецензенти и сите се доделуваат при зачувување."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Избрани рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Сè уште нема избран рецензент."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Отстрани {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "За сите се користат иста порака, исти рокови и ист вид рецензија. Секој рецензент добива своја е-пошта, со своето име и своја врска за пристап."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Додај рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} не може да се додаде: веќе е доделен во овој круг на рецензија или не е рецензент на ова списание."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Изберете најмногу {$max} рецензенти одеднаш."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} е додаден во избраните рецензенти."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} е отстранет од избраните рецензенти."

@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: pt\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Atribuir vários revisores"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Acrescenta o botão \"Adicionar vários revisores\" à fase de revisão, para escolher vários revisores de uma vez e enviar a cada um o pedido de revisão, com a mesma mensagem, os mesmos prazos e o mesmo tipo de revisão."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Adicionar vários revisores"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Pesquise os revisores abaixo e clique em \"{$select}\" em cada um que pretende convidar. São acrescentados à lista de revisores selecionados, e todos são atribuídos quando guardar."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Revisores selecionados"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Ainda não foi selecionado nenhum revisor."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Remover {$name}"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "A mesma mensagem, os mesmos prazos e o mesmo tipo de revisão aplicam-se a todos. Cada revisor recebe o seu próprio e-mail, com o seu nome e a sua própria ligação de acesso."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Adicionar revisores"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Não é possível adicionar {$name}: já atribuído nesta ronda de revisão ou não é revisor desta revista."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Selecione no máximo {$max} revisores de cada vez."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} foi adicionado à lista de revisores selecionados."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} foi retirado da lista de revisores selecionados."

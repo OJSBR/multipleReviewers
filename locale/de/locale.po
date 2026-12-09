@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: de\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Mehrere Gutachter/innen zuweisen"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Fügt der Begutachtungsphase die Schaltfläche „Mehrere Gutachter/innen hinzufügen“ hinzu, um mehrere Gutachter/innen auf einmal auszuwählen und jeder Person die Begutachtungsanfrage mit derselben Nachricht, denselben Fristen und derselben Begutachtungsart zu senden."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Mehrere Gutachter/innen hinzufügen"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Suchen Sie unten die Gutachter/innen und klicken Sie bei jeder Person, die Sie einladen möchten, auf „{$select}“. Sie werden der Liste der ausgewählten Gutachter/innen hinzugefügt und beim Speichern alle zugewiesen."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Ausgewählte Gutachter/innen"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Noch keine Gutachter/innen ausgewählt."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "{$name} entfernen"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Dieselbe Nachricht, dieselben Fristen und dieselbe Begutachtungsart gelten für alle. Jede Person erhält eine eigene E-Mail mit ihrem Namen und ihrem eigenen Zugangslink."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Gutachter/innen hinzufügen"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} kann nicht hinzugefügt werden: bereits dieser Begutachtungsrunde zugewiesen oder kein/e Gutachter/in dieser Zeitschrift."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Wählen Sie höchstens {$max} Gutachter/innen auf einmal aus."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} wurde zu den ausgewählten Gutachter/innen hinzugefügt."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} wurde aus den ausgewählten Gutachter/innen entfernt."

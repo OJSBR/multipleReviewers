@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: fi\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Määritä useita arvioijia"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Lisää arviointivaiheeseen painikkeen \"Lisää useita arvioijia\", jotta useita arvioijia voidaan valita kerralla ja lähettää kullekin arviointipyyntö samalla viestillä, samoilla määräajoilla ja samalla arviointityypillä."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Lisää useita arvioijia"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Hae arvioijat alta ja napsauta \"{$select}\" jokaisen kutsuttavan kohdalla. Heidät lisätään valittujen arvioijien luetteloon, ja kaikki määritetään tallennettaessa."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Valitut arvioijat"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Arvioijaa ei ole vielä valittu."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Poista {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Kaikille käytetään samaa viestiä, samoja määräaikoja ja samaa arviointityyppiä. Jokainen arvioija saa oman sähköpostin omalla nimellään ja omalla pääsylinkillään."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Lisää arvioijat"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Käyttäjää {$name} ei voi lisätä: on jo määritetty tälle arviointikierrokselle tai ei ole tämän lehden arvioija."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Valitse kerralla enintään {$max} arvioijaa."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} lisättiin valittuihin arvioijiin."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} poistettiin valituista arvioijista."

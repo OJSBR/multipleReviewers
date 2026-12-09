@@ -1,0 +1,46 @@
+on: [push, pull_request]
+name: multipleReviewers
+permissions:
+  contents: read
+jobs:
+  multipleReviewers:
+    runs-on: [self-hosted, cronos]
+    strategy:
+      fail-fast: false
+      # The runner of cronos shares the server with sites: two builds of OJS at a time at most.
+      max-parallel: 2
+      matrix:
+        include:
+          - application: ojs
+            php-version: 8.3
+            database: mysql
+          - application: ojs
+            php-version: 8.2
+            database: mysql
+          - application: ojs
+            php-version: 8.3
+            database: pgsql
+          - application: ojs
+            php-version: 8.2
+            database: pgsql
+    name: multipleReviewers
+    steps:
+      - uses: pkp/pkp-github-actions@v1
+        with:
+          node_version: 20
+          branch: 'stable-3_5_0'
+          repository: pkp
+          plugin: true
+          dataset_inject: true
+      # pkp-github-actions runs the tests of a plugin on push and pull_request only: a run by
+      # hand would end green without testing anything. Run them the same way it does.
+      - name: Run the tests of the plugin (run by hand)
+        if: ${{ github.event_name == 'workflow_dispatch' }}
+        shell: bash
+        run: source "${{ github.workspace }}/pkp-github-actions/.github/actions/run-plugin-actions.sh"
+        env:
+          APP_BRANCH: 'stable-3_5_0'
+          DATASET_BRANCH: 'stable-3_5_0'
+          GITHUB_EVENT_HEAD_REF: ${{ github.ref_name }}
+          GITHUB_EVENT_HEAD_REPO_HTML_URL: 'https://github.com/${{ github.repository }}'
+          GITHUB_EVENT_HEAD_REPO_NAME: ${{ github.event.repository.name }}

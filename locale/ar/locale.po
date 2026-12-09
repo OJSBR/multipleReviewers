@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ar\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "تعيين عدة محكّمين"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "يضيف الزر \"إضافة عدة محكّمين\" إلى مرحلة التحكيم، لاختيار عدة محكّمين دفعة واحدة وإرسال طلب التحكيم إلى كل منهم، بالرسالة نفسها والمواعيد نفسها ونوع التحكيم نفسه."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "إضافة عدة محكّمين"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "ابحث عن المحكّمين أدناه وانقر \"{$select}\" لكل من تريد دعوته. تتم إضافتهم إلى قائمة المحكّمين المختارين، ويتم تعيينهم جميعًا عند الحفظ."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "المحكّمون المختارون"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "لم يتم اختيار أي محكّم بعد."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "إزالة {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "تُستخدم الرسالة نفسها والمواعيد نفسها ونوع التحكيم نفسه للجميع. يتلقى كل محكّم بريده الخاص، باسمه ورابط الدخول الخاص به."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "إضافة المحكّمين"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "لا يمكن إضافة {$name}: معيّن بالفعل في جولة التحكيم هذه أو ليس محكّمًا في هذه المجلة."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "اختر {$max} محكّمين كحد أقصى في كل مرة."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "تمت إضافة {$name} إلى المحكّمين المختارين."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "تمت إزالة {$name} من المحكّمين المختارين."

@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: fr_CA\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Assigner plusieurs évaluateurs"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Ajoute le bouton « Ajouter plusieurs évaluateurs » à l'étape d'évaluation, pour choisir plusieurs évaluateurs à la fois et envoyer à chacun la demande d'évaluation, avec le même message, les mêmes échéances et le même type d'évaluation."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Ajouter plusieurs évaluateurs"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Recherchez les évaluateurs ci-dessous et cliquez sur « {$select} » pour chacun de ceux que vous voulez inviter. Ils sont ajoutés à la liste des évaluateurs sélectionnés et tous sont assignés à l'enregistrement."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Évaluateurs sélectionnés"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Aucun évaluateur sélectionné pour l'instant."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Retirer {$name}"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Le même message, les mêmes échéances et le même type d'évaluation s'appliquent à tous. Chaque évaluateur reçoit son propre courriel, avec son nom et son propre lien d'accès."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Ajouter les évaluateurs"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Impossible d'ajouter {$name} : déjà assigné à cette ronde d'évaluation ou n'est pas évaluateur de cette revue."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Sélectionnez au plus {$max} évaluateurs à la fois."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} a été ajouté aux évaluateurs sélectionnés."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} a été retiré des évaluateurs sélectionnés."

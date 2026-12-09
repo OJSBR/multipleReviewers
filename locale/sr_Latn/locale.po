@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: sr_Latn\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Dodeli više recenzenata"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Dodaje dugme „Dodaj više recenzenata“ u fazu recenzije, da bi se izabralo više recenzenata odjednom i svakom poslao zahtev za recenziju sa istom porukom, istim rokovima i istim tipom recenzije."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Dodaj više recenzenata"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Pretražite recenzente ispod i kliknite „{$select}“ kod svakog koga želite da pozovete. Dodaju se na listu izabranih recenzenata i svi se dodeljuju prilikom čuvanja."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Izabrani recenzenti"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Još nije izabran nijedan recenzent."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Ukloni {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Za sve se koriste ista poruka, isti rokovi i isti tip recenzije. Svaki recenzent dobija svoj imejl, sa svojim imenom i svojim linkom za pristup."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Dodaj recenzente"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} ne može biti dodat: već je dodeljen ovom krugu recenzije ili nije recenzent ovog časopisa."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Izaberite najviše {$max} recenzenata odjednom."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} je dodat među izabrane recenzente."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} je uklonjen iz izabranih recenzenata."

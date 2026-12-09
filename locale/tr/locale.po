@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: tr\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Birden çok hakem ata"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Değerlendirme aşamasına \"Birden çok hakem ekle\" düğmesini ekler; böylece birden çok hakem bir kerede seçilir ve her birine aynı mesaj, aynı süreler ve aynı değerlendirme türüyle değerlendirme isteği gönderilir."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Birden çok hakem ekle"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Aşağıda hakemleri arayın ve davet etmek istediğiniz her birinin yanında \"{$select}\" düğmesine tıklayın. Seçilen hakemler listesine eklenirler ve kaydettiğinizde hepsi atanır."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Seçilen hakemler"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Henüz hakem seçilmedi."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "{$name} kaldır"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Herkes için aynı mesaj, aynı süreler ve aynı değerlendirme türü kullanılır. Her hakem kendi adı ve kendi erişim bağlantısıyla ayrı bir e-posta alır."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Hakemleri ekle"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} eklenemiyor: bu değerlendirme turuna zaten atanmış veya bu derginin hakemi değil."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Bir kerede en fazla {$max} hakem seçin."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} seçilen hakemlere eklendi."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} seçilen hakemlerden çıkarıldı."

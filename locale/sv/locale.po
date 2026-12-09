@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: sv\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Tilldela flera granskare"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Lägger till knappen \"Lägg till flera granskare\" i granskningsfasen, så att flera granskare kan väljas på en gång och var och en får granskningsförfrågan med samma meddelande, samma tidsfrister och samma granskningstyp."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Lägg till flera granskare"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Sök efter granskarna nedan och klicka på \"{$select}\" vid var och en som du vill bjuda in. De läggs till i listan över valda granskare, och alla tilldelas när du sparar."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Valda granskare"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Ingen granskare vald ännu."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Ta bort {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Samma meddelande, samma tidsfrister och samma granskningstyp används för alla. Varje granskare får ett eget e-postmeddelande med sitt namn och sin egen åtkomstlänk."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Lägg till granskare"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} kan inte läggas till: redan tilldelad denna granskningsomgång eller inte granskare för denna tidskrift."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Välj högst {$max} granskare åt gången."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} har lagts till bland de valda granskarna."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} har tagits bort från de valda granskarna."

@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: hy\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Նշանակել մի քանի գրախոսների"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Գրախոսման փուլին ավելացնում է «Ավելացնել մի քանի գրախոսների» կոճակը՝ միանգամից մի քանի գրախոսներ ընտրելու և յուրաքանչյուրին նույն հաղորդագրությամբ, նույն ժամկետներով և գրախոսման նույն տեսակով գրախոսման հարցում ուղարկելու համար։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Ավելացնել մի քանի գրախոսների"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Որոնեք գրախոսներին ստորև և սեղմեք «{$select}»՝ յուրաքանչյուրի համար, ում ցանկանում եք հրավիրել։ Նրանք ավելացվում են ընտրված գրախոսների ցանկին, և պահպանելիս բոլորը նշանակվում են։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Ընտրված գրախոսներ"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Դեռ ոչ մի գրախոս ընտրված չէ։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Հեռացնել {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Բոլորի համար օգտագործվում են նույն հաղորդագրությունը, նույն ժամկետները և գրախոսման նույն տեսակը։ Յուրաքանչյուր գրախոս ստանում է իր նամակը՝ իր անունով և մուտքի իր հղումով։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Ավելացնել գրախոսներ"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name}-ին հնարավոր չէ ավելացնել. արդեն նշանակված է գրախոսման այս փուլում կամ այս ամսագրի գրախոս չէ։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Միանգամից ընտրեք առավելագույնը {$max} գրախոս։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name}-ն ավելացվեց ընտրված գրախոսներին։"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name}-ը հեռացվեց ընտրված գրախոսներից։"

@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: it\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Assegna più revisori"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Aggiunge il pulsante \"Aggiungi più revisori\" alla fase di revisione, per scegliere più revisori in una volta e inviare a ciascuno la richiesta di revisione, con lo stesso messaggio, le stesse scadenze e lo stesso tipo di revisione."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Aggiungi più revisori"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Cerca i revisori qui sotto e fai clic su \"{$select}\" per ciascuno che vuoi invitare. Vengono aggiunti all'elenco dei revisori selezionati e tutti vengono assegnati al salvataggio."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Revisori selezionati"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Nessun revisore selezionato."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Rimuovi {$name}"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Lo stesso messaggio, le stesse scadenze e lo stesso tipo di revisione valgono per tutti. Ogni revisore riceve la propria email, con il proprio nome e il proprio link di accesso."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Aggiungi revisori"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Impossibile aggiungere {$name}: già assegnato a questo round di revisione o non è revisore di questa rivista."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Seleziona al massimo {$max} revisori alla volta."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} aggiunto ai revisori selezionati."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} rimosso dai revisori selezionati."

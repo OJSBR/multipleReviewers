@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: bg\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Назначаване на няколко рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Добавя бутона „Добавяне на няколко рецензенти“ в етапа на рецензиране, за да се изберат няколко рецензенти наведнъж и на всеки да се изпрати покана за рецензия със същото съобщение, същите срокове и същия вид рецензиране."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Добавяне на няколко рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Потърсете рецензентите по-долу и натиснете „{$select}“ за всеки, когото искате да поканите. Те се добавят към списъка с избрани рецензенти и всички се назначават при запазване."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Избрани рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Все още няма избран рецензент."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Премахване на {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "За всички се използват едно и също съобщение, едни и същи срокове и един и същ вид рецензиране. Всеки рецензент получава свой имейл със своето име и своя връзка за достъп."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Добавяне на рецензенти"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} не може да бъде добавен: вече е назначен в този кръг на рецензиране или не е рецензент на това списание."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Изберете най-много {$max} рецензенти наведнъж."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} е добавен към избраните рецензенти."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} е премахнат от избраните рецензенти."

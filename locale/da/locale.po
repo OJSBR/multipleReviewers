@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: da\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Tildel flere bedømmere"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Tilføjer knappen \"Tilføj flere bedømmere\" til bedømmelsesfasen, så flere bedømmere kan vælges på én gang og hver især få bedømmelsesanmodningen med samme besked, samme frister og samme bedømmelsestype."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Tilføj flere bedømmere"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Søg efter bedømmerne nedenfor, og klik på \"{$select}\" ved hver, du vil invitere. De føjes til listen over valgte bedømmere, og alle tildeles, når du gemmer."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Valgte bedømmere"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Ingen bedømmer valgt endnu."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Fjern {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Den samme besked, de samme frister og den samme bedømmelsestype bruges for alle. Hver bedømmer modtager sin egen e-mail med sit navn og sit eget adgangslink."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Tilføj bedømmere"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} kan ikke tilføjes: allerede tildelt denne bedømmelsesrunde eller ikke bedømmer for dette tidsskrift."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Vælg højst {$max} bedømmere ad gangen."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} er føjet til de valgte bedømmere."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} er fjernet fra de valgte bedømmere."

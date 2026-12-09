@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: hu\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Több bíráló kijelölése"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "A bírálati szakaszhoz hozzáadja a „Több bíráló hozzáadása” gombot, hogy egyszerre több bírálót lehessen kiválasztani, és mindegyiküknek ugyanazzal az üzenettel, határidőkkel és bírálati típussal menjen el a felkérés."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Több bíráló hozzáadása"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Keresse meg alább a bírálókat, és kattintson a „{$select}” gombra mindenkinél, akit meg szeretne hívni. A kiválasztott bírálók listájára kerülnek, és mentéskor mindannyian kijelölésre kerülnek."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Kiválasztott bírálók"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Még nincs kiválasztott bíráló."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "{$name} eltávolítása"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Mindenkire ugyanaz az üzenet, ugyanazok a határidők és ugyanaz a bírálati típus vonatkozik. Minden bíráló saját e-mailt kap, a saját nevével és saját hozzáférési linkjével."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Bírálók hozzáadása"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} nem adható hozzá: már ki van jelölve ebben a bírálati körben, vagy nem bírálója ennek a folyóiratnak."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Egyszerre legfeljebb {$max} bírálót válasszon."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} bekerült a kiválasztott bírálók közé."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} kikerült a kiválasztott bírálók közül."

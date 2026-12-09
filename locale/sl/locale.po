@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: sl\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Dodeli več recenzentov"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Fazi recenziranja doda gumb »Dodaj več recenzentov«, da lahko izberete več recenzentov hkrati in vsakemu pošljete prošnjo za recenzijo z istim sporočilom, istimi roki in isto vrsto recenzije."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Dodaj več recenzentov"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Spodaj poiščite recenzente in pri vsakem, ki ga želite povabiti, kliknite »{$select}«. Dodani bodo na seznam izbranih recenzentov in ob shranjevanju bodo dodeljeni vsi."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Izbrani recenzenti"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Noben recenzent še ni izbran."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Odstrani {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Za vse se uporabijo isto sporočilo, isti roki in ista vrsta recenzije. Vsak recenzent prejme svoje e-sporočilo s svojim imenom in svojo povezavo za dostop."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Dodaj recenzente"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} ni mogoče dodati: je že dodeljen temu krogu recenzij ali ni recenzent te revije."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Naenkrat izberite največ {$max} recenzentov."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} je dodan med izbrane recenzente."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} je odstranjen iz izbranih recenzentov."

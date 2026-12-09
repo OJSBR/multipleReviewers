@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: ka\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "რამდენიმე რეცენზენტის დანიშვნა"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "რეცენზირების ეტაპს ამატებს ღილაკს „რამდენიმე რეცენზენტის დამატება“, რათა ერთდროულად აირჩიოთ რამდენიმე რეცენზენტი და თითოეულს გაეგზავნოს რეცენზირების მოთხოვნა ერთი და იმავე შეტყობინებით, ვადებითა და რეცენზირების ტიპით."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "რამდენიმე რეცენზენტის დამატება"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "მოძებნეთ რეცენზენტები ქვემოთ და დააჭირეთ „{$select}“ თითოეულთან, ვისი მოწვევაც გსურთ. ისინი ემატება არჩეული რეცენზენტების სიას და შენახვისას ყველა ინიშნება."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "არჩეული რეცენზენტები"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "რეცენზენტი ჯერ არ არის არჩეული."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "{$name}-ის წაშლა"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "ყველასთვის გამოიყენება ერთი და იგივე შეტყობინება, ვადები და რეცენზირების ტიპი. თითოეული რეცენზენტი იღებს საკუთარ წერილს თავისი სახელითა და წვდომის საკუთარი ბმულით."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "რეცენზენტების დამატება"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name}-ის დამატება შეუძლებელია: უკვე დანიშნულია რეცენზირების ამ რაუნდში ან არ არის ამ ჟურნალის რეცენზენტი."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "ერთ ჯერზე აირჩიეთ არაუმეტეს {$max} რეცენზენტი."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} დაემატა არჩეულ რეცენზენტებს."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} ამოიშალა არჩეული რეცენზენტებიდან."

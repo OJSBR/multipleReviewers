@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: pt_BR\n"
+
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Designar vários avaliadores"
+
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Acrescenta o botão \"Adicionar vários avaliadores\" na etapa de avaliação, para escolher vários avaliadores de uma vez e enviar a cada um o convite de avaliação, com a mesma mensagem, os mesmos prazos e o mesmo tipo de avaliação."
+
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Adicionar vários avaliadores"
+
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Busque os avaliadores abaixo e clique em \"{$select}\" em cada um que deseja convidar. Eles entram na lista de avaliadores selecionados, e todos são designados quando você salvar."
+
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Avaliadores selecionados"
+
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Nenhum avaliador selecionado ainda."
+
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Remover {$name}"
+
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "A mesma mensagem, os mesmos prazos e o mesmo tipo de avaliação valem para todos. Cada avaliador recebe o seu próprio e-mail, com o seu nome e o seu link de acesso."
+
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Adicionar avaliadores"
+
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "Não é possível adicionar {$name}: já designado nesta rodada de avaliação ou não é avaliador desta revista."
+
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Selecione no máximo {$max} avaliadores de cada vez."
+
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} entrou na lista de avaliadores selecionados."
+
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} saiu da lista de avaliadores selecionados."

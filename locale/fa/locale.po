@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: fa\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "تعیین چند داور"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "دکمه «افزودن چند داور» را به مرحله داوری اضافه می‌کند تا چند داور یک‌جا انتخاب شوند و درخواست داوری با همان پیام، همان مهلت‌ها و همان نوع داوری برای هر یک فرستاده شود."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "افزودن چند داور"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "داوران را در پایین جست‌وجو کنید و برای هر کسی که می‌خواهید دعوت کنید روی «{$select}» کلیک کنید. آنها به فهرست داوران انتخاب‌شده افزوده می‌شوند و هنگام ذخیره همه تعیین می‌شوند."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "داوران انتخاب‌شده"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "هنوز هیچ داوری انتخاب نشده است."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "حذف {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "پیام، مهلت‌ها و نوع داوری برای همه یکسان است. هر داور ایمیل جداگانه با نام خود و پیوند دسترسی خود دریافت می‌کند."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "افزودن داوران"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "افزودن {$name} ممکن نیست: قبلاً در این دور داوری تعیین شده یا داور این مجله نیست."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "در هر بار حداکثر {$max} داور انتخاب کنید."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} به داوران انتخاب‌شده افزوده شد."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} از داوران انتخاب‌شده حذف شد."

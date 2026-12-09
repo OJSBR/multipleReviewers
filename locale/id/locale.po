@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: OJSBR\n"
+"Language-Team: OJSBR\n"
+"Language: id\n"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.displayName"
+msgstr "Tetapkan beberapa reviewer"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.description"
+msgstr "Menambahkan tombol \"Tambah beberapa reviewer\" pada tahap review, untuk memilih beberapa reviewer sekaligus dan mengirimkan permintaan review kepada masing-masing, dengan pesan, tenggat, dan jenis review yang sama."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.button"
+msgstr "Tambah beberapa reviewer"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.intro"
+msgstr "Cari reviewer di bawah dan klik \"{$select}\" pada setiap reviewer yang ingin Anda undang. Mereka ditambahkan ke daftar reviewer terpilih, dan semuanya ditetapkan saat Anda menyimpan."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.selected"
+msgstr "Reviewer terpilih"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.none"
+msgstr "Belum ada reviewer yang dipilih."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removeName"
+msgstr "Hapus {$name}"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.sameMessage"
+msgstr "Pesan, tenggat, dan jenis review yang sama berlaku untuk semua. Setiap reviewer menerima email sendiri, dengan namanya dan tautan aksesnya sendiri."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.submit"
+msgstr "Tambah reviewer"
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.invalidReviewer"
+msgstr "{$name} tidak dapat ditambahkan: sudah ditetapkan pada putaran review ini atau bukan reviewer jurnal ini."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.error.tooMany"
+msgstr "Pilih paling banyak {$max} reviewer sekaligus."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.added"
+msgstr "{$name} ditambahkan ke reviewer terpilih."
+
+#, fuzzy
+msgid "plugins.generic.multipleReviewers.removed"
+msgstr "{$name} dihapus dari reviewer terpilih."
